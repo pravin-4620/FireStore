@@ -1,0 +1,45 @@
+{
+  "name": "cracker-shopping-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.21.1",
+    "axios": "^1.6.5",
+    "react-icons": "^5.0.1",
+    "@emotion/react": "^11.11.3",
+    "@emotion/styled": "^11.11.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "start:customer": "PORT=3000 react-scripts start",
+    "start:seller": "PORT=3002 REACT_APP_DEFAULT_ROUTE=/seller/dashboard react-scripts start",
+    "build": "react-scripts build",
+    "build:customer": "react-scripts build",
+    "build:seller": "REACT_APP_DEFAULT_ROUTE=/seller/dashboard react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "react-scripts": "5.0.1"
+  },
+  "proxy": "http://localhost:8080"
+}

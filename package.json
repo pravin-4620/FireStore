@@ -1,0 +1,18 @@
+{
+  "name": "cracker-shopping-platform",
+  "version": "1.0.0",
+  "description": "Full-stack Online Cracker Shopping Platform with multi-role support",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm start",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "keywords": ["ecommerce", "cracker", "shopping", "nodejs", "react"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
